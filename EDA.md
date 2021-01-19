@@ -49,5 +49,7 @@ Plots for price vs neighborhood groups for Entire apt/house, private rooms and s
 ![Screen Shot 2021-01-19 at 9 58 33 PM](https://user-images.githubusercontent.com/55112763/105063311-991d4980-5aa1-11eb-8dec-b07569d55986.png)
 ![Screen Shot 2021-01-19 at 9 58 39 PM](https://user-images.githubusercontent.com/55112763/105063312-99b5e000-5aa1-11eb-82fd-976f6ba426e2.png)
 ![Screen Shot 2021-01-19 at 9 58 51 PM](https://user-images.githubusercontent.com/55112763/105063314-9a4e7680-5aa1-11eb-9308-6e986e2ff7a4.png)
-  
+ 
+
+[Next: Model Building] (https://github.com/Ashok-Ab4/House-Prices-AirBnB/wiki/Model-Building) 
  
