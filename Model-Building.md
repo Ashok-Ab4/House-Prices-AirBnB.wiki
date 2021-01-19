@@ -39,5 +39,5 @@ R squared = 49.36%
 ![Screen Shot 2021-01-19 at 10 05 14 PM](https://user-images.githubusercontent.com/55112763/105064106-81929080-5aa2-11eb-8fe0-8c2d92b9e778.png)
 
 
-[Next: Conclusion](https://github.com/Ashok-Ab4/House-Prices-AirBnB/wiki/Model-Building)
+[Next: Conclusion](https://github.com/Ashok-Ab4/House-Prices-AirBnB/wiki/Conclusion-and-Scope)
 
