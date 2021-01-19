@@ -22,3 +22,5 @@ These models were judged on least error and most R squared values and based on t
 This model was then used to make price predictions on the test dataset and performed reasonably well considering that no model had extremely good performance. Boxplots were then made to display which model had the best performance metrics among all of the ones selected.
 
 ![Screen Shot 2021-01-19 at 9 56 05 PM](https://user-images.githubusercontent.com/55112763/105062909-22804c00-5aa1-11eb-81d5-7ec2b7edb1c8.png)
+
+[Next: EDA](https://github.com/Ashok-Ab4/House-Prices-AirBnB/wiki/EDA)
